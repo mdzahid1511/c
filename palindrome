@@ -1,0 +1,28 @@
+#include<stdio.h>
+int isPalindrome(int x) {
+    int y=0,z;
+    if(x<0){
+        z=-1*x;
+    }else{
+        z=x;
+    }
+    while(z!=0){
+        y=(y*10)+(z%10);
+        z=(z)/10;
+    }
+    if(x==y){
+        printf("%d true",y);
+    }else if(x<0){
+        printf("%d- false",y);
+    }else{
+        printf("%d false",y);
+    }
+    return 1;
+}
+int main(){
+    int a;
+    printf("enter a");
+    scanf("%d",&a);
+    isPalindrome(a);
+    return 0;
+}
